@@ -1,0 +1,13 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}{% endblock %}
+
+{% block body %}
+<h1>Puissance de chaque race</h1>
+
+{% for survivant in survivants %}
+    <p><strong>Race : </strong> {{survivant[0].race.raceName}} </p>
+    <p><strong>Puissance : </strong>{{ survivant[1] }}</p><br>
+{% endfor %}
+
+{% endblock %}

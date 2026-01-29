@@ -1,0 +1,26 @@
+
+@use 'general';
+@use 'nav';
+@use 'filterbar';
+@use 'survivants';
+
+form {
+    label {
+        font-weight: 700;
+    }
+
+    #filter_survivant_classe {
+        display: grid;
+        grid-template-columns: repeat(3, 50px 1fr);
+        align-items: center;
+    }
+    div:nth-child(4) {
+        margin: auto;
+        justify-self: center;
+
+        button {
+            width: 100%;
+            padding-inline: 1rem;
+        }
+    }
+}
